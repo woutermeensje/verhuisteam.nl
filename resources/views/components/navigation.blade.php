@@ -2,7 +2,10 @@
     <div class="bg-white border-b border-gray-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-6 py-3 flex items-center gap-6">
             <a href="/" class="flex-shrink-0" aria-label="Verhuisteam.nl – home">
-                <img src="/site-logo/verhuisteam-logo.svg" alt="Verhuisteam.nl" class="site-logo" width="529" height="90">
+                <span class="site-logo">
+                    <span class="site-logo__part">Verhuis-</span>
+                    <span class="site-logo__part site-logo__accent">team.nl</span>
+                </span>
             </a>
             <ul class="site-menu hidden lg:flex ml-auto">
                 @foreach (config('site.menu') as $item)

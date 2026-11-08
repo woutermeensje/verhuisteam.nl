@@ -41,7 +41,7 @@
 
     <div class="footer-bottom">
         <p>
-            <span>&copy; {{ now()->year }} <a href="/">Verhuisteam.nl</a>, onderdeel van <a href="https://inhuren.com">Inhuren.com</a></span>
+            <span>&copy; {{ now()->year }} <a href="/" class="footer-brand">Verhuisteam.nl</a>, onderdeel van <a href="https://inhuren.com">Inhuren.com</a></span>
             <span class="footer-bottom__links">
                 <a href="https://inhuren.com/blog">Nieuws</a>
                 <a href="/over-ons">Over ons</a>

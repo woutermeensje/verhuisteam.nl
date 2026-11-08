@@ -17,6 +17,17 @@ a, a:hover, a:focus { text-decoration: none !important; }
    'static' zorgt dat ze altijd in de CSS staan, ook als Tailwind ze nergens ziet. */
 @theme static {
     --font-work-sans:          'Work Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-balgin:             'Balgin', var(--font-work-sans);
+}
+
+/* Balgin Bold (logo), staat in public/fonts/. */
+@font-face {
+    font-family: 'Balgin';
+    src: url('/fonts/Balgin-Bold.woff2') format('woff2'),
+         url('/fonts/Balgin-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
 }
 
 @theme {
@@ -702,16 +713,35 @@ body {
     color: var(--footer-muted);
 }
 
+/* Merknaam in de footer in het logo-lettertype. */
+.footer-bottom a.footer-brand {
+    font-family: var(--font-balgin);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
 .footer-bottom__links {
     display: flex;
     gap: 1rem;
 }
 
 /* Aanvullingen voor de publieke Verhuisteam-pagina's. */
+/* Tekstlogo, gelijk aan student-inhuren-platform: "Verhuis-" oranje boven "team.nl" blauw. */
 .site-logo {
-    display: block;
-    width: 260px;
-    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-family: var(--font-balgin);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    color: var(--color-logo-orange);
+}
+
+.site-logo__accent {
+    color: var(--color-logo-blue);
 }
 
 .site-menu__link[aria-current="page"] {
@@ -780,7 +810,7 @@ body {
 }
 
 @media (max-width: 640px) {
-    .site-logo { width: min(235px, 65vw); }
+    .site-logo { font-size: 15px; }
     .hp-sectors { grid-template-columns: 1fr; }
     .vt-services { grid-template-columns: 1fr; gap: 2rem; }
     .hp-list--two { grid-template-columns: 1fr; }
