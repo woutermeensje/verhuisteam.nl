@@ -726,13 +726,11 @@ body {
 }
 
 /* Aanvullingen voor de publieke Verhuisteam-pagina's. */
-/* Tekstlogo, gelijk aan student-inhuren-platform: "Verhuis-" oranje boven "team.nl" blauw. */
+/* Tekstlogo op één regel: "Verhuis" oranje, "team.nl" blauw. */
 .site-logo {
     display: flex;
-    flex-direction: column;
-    gap: 2px;
     font-family: var(--font-balgin);
-    font-size: 16px;
+    font-size: 18px;
     font-weight: 700;
     line-height: 1;
     letter-spacing: -0.02em;
@@ -810,7 +808,6 @@ body {
 }
 
 @media (max-width: 640px) {
-    .site-logo { font-size: 15px; }
     .hp-sectors { grid-template-columns: 1fr; }
     .vt-services { grid-template-columns: 1fr; gap: 2rem; }
     .hp-list--two { grid-template-columns: 1fr; }
