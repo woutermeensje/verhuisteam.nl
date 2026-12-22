@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\VerhuiscalculatorController;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'welcome')->name('home');
@@ -7,6 +8,12 @@ Route::view('/', 'welcome')->name('home');
 foreach (['diensten', 'tarieven', 'over-ons', 'contact'] as $page) {
     Route::view('/'.$page, 'pages.'.$page)->name($page);
 }
+
+// Testpagina: verhuiskosten inschatten (staat niet in het menu of de sitemap).
+Route::get('/verhuiskosten-berekenen', [VerhuiscalculatorController::class, 'show'])->name('verhuiscalculator');
+Route::post('/verhuiskosten-berekenen', [VerhuiscalculatorController::class, 'estimate'])
+    ->middleware('throttle:10,1')
+    ->name('verhuiscalculator.estimate');
 
 // Oude links blijven bruikbaar; accounts en aanvragen lopen via Inhuren.com.
 Route::permanentRedirect('/informatie-aanvragen', config('site.platform.information'));

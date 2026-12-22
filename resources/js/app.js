@@ -1,3 +1,5 @@
+import './verhuiscalculator';
+
 const initializeMobileNavigation = () => {
     document.querySelectorAll('[data-mobile-nav]').forEach((nav) => {
         if (nav._mobileNavigationInitialized) {

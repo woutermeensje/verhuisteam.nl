@@ -18,6 +18,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="GeY42G8Hg9q6Xj7OEKlEZV4ecZo8MCB2Nnx28ncihOM" />
     <title>{{ $pageTitle }}</title>
     @if ($description)
         <meta name="description" content="{{ $description }}">
